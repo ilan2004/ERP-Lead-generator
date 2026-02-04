@@ -1,0 +1,9 @@
+certstream>=1.11
+python-whois>=0.8.0
+dnspython>=2.4.0
+requests>=2.31.0
+psycopg2-binary>=2.9.9
+pandas>=2.1.0
+termcolor>=2.4.0
+fastapi>=0.109.0
+uvicorn>=0.27.0
